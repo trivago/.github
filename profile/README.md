@@ -3,11 +3,11 @@
 ### 📝 Latest tech insights
 
 <!-- BLOG-POST-LIST:START -->
+- [The Web Performance Journey at trivago, Part 1: Doing Less on the Page](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/)
 - [Recycle your tests: many shades of green](https://tech.trivago.com/post/2026-11-12-recycle-your-tests-many-shades-of-green/)
 - [Spin-Up, Test, Tear-Down: How trivago Runs 600+ Preview Environments on Kubernetes](https://tech.trivago.com/post/2026-10-20-spin-up-test-tear-down-how-trivago-runs-600-preview-environments-on-kubernetes/)
 - ["I'm Sorry, Have We Met?" — Frictionless Memory for AI](https://tech.trivago.com/post/2026-10-16-im-sorry-have-we-met--frictionless-memory-for-ai/)
 - [From Tools to Teammates: How AI Empowered Our UX Team to Level Up](https://tech.trivago.com/post/2026-10-02-from-tools-to-teammates-how-ai-empowered-our-ux-team-to-level-up/)
-- [Agents, Randomness, and Receipts: Notes from trivago's QA Meetup](https://tech.trivago.com/post/2026-08-12-agents-randomness-and-receipts-notes-from-trivagos-qa-meetup/)
 <!-- BLOG-POST-LIST:END -->
 
 ### We're hiring
