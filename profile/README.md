@@ -3,11 +3,11 @@
 ### 📝 Latest tech insights
 
 <!-- BLOG-POST-LIST:START -->
+- [Your CI Pipeline Is the Speed Limit for AI Agents](https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/)
 - [The Web Performance Journey at trivago, Part 2: Third Parties and Tracking](https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/)
 - [The Web Performance Journey at trivago, Part 1: Doing Less on the Page](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/)
 - [Recycle your tests: many shades of green](https://tech.trivago.com/post/2026-11-12-recycle-your-tests-many-shades-of-green/)
 - [Spin-Up, Test, Tear-Down: How trivago Runs 600+ Preview Environments on Kubernetes](https://tech.trivago.com/post/2026-10-20-spin-up-test-tear-down-how-trivago-runs-600-preview-environments-on-kubernetes/)
-- ["I'm Sorry, Have We Met?" — Frictionless Memory for AI](https://tech.trivago.com/post/2026-10-16-im-sorry-have-we-met--frictionless-memory-for-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 ### We're hiring
