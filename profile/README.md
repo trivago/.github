@@ -3,11 +3,11 @@
 ### 📝 Latest tech insights
 
 <!-- BLOG-POST-LIST:START -->
+- [Building "One trivago": How We Unified iOS and Android With KMP](https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp/)
 - [The Web Performance Journey at trivago, Part 3: Rendering in the Right Place](https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/)
 - [Your CI Pipeline Is the Speed Limit for AI Agents](https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/)
 - [The Web Performance Journey at trivago, Part 2: Third Parties and Tracking](https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/)
 - [The Web Performance Journey at trivago, Part 1: Doing Less on the Page](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/)
-- [Recycle your tests: many shades of green](https://tech.trivago.com/post/2026-11-12-recycle-your-tests-many-shades-of-green/)
 <!-- BLOG-POST-LIST:END -->
 
 ### We're hiring
